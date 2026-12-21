@@ -145,7 +145,8 @@
   .video-card p { color: var(--muted); font-size: 13.5px; margin-top: 4px; }
 
   /* Services */
-  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 32px; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 28px; }
+  .cards.three { grid-template-columns: repeat(3, 1fr); }
   .card {
     border: 1px solid var(--border); border-radius: 16px; padding: 28px;
     background: rgba(255,255,255,.88); transition: box-shadow .15s;
@@ -181,7 +182,7 @@
   @media (max-width: 820px) {
     .hero { grid-template-columns: 1fr; padding-top: 44px; }
     .hero h1 { font-size: 34px; }
-    .cards, .prof-grid, .about-grid { grid-template-columns: 1fr; }
+    .cards, .cards.three, .prof-grid, .about-grid { grid-template-columns: 1fr; }
     nav { display: none; }
   }
 </style>
@@ -206,6 +207,7 @@
   <div>
     <h1><span class="haidi">Haidi 凱迪</span><br>陪住香港 SEN 家庭同老師</h1>
     <p class="tagline">專為香港特殊教育需要而設嘅 AI 支援平台——由家長到老師，由早期介入到 IEP，一站提供貼心、專業、即時嘅支援。</p>
+    <p class="tagline" style="margin-top:14px; color:var(--green-deep); font-weight:600;">三層支援：豐富知識庫 · 社群交流 · 一對一個人化</p>
     <div class="principle">人機協同智能 —— 科技加持專業，唔係取代人。AI 係助手，專業判斷始終由人。</div>
     <div class="hero-actions">
       <a class="btn btn-primary" href="https://wa.me/85298732733">WhatsApp Haidi</a>
@@ -228,17 +230,47 @@
   <div class="about-grid">
     <div class="about-item"><h3>1999 年創立</h3><p>廿七年本地科技服務底蘊，唔係一夜爆紅嘅新創。</p></div>
     <div class="about-item"><h3>專業把關</h3><p>由冼權鋒教授等特殊教育專業人士主持社群、提供指導。</p></div>
-    <div class="about-item"><h3>資訊一站式</h3><p>整合教育局、衞生署、社署等部門嘅最新指引同資源，家長同老師一個平台就搵齊，唔使逐個網頁撲。</p></div>
+    <div class="about-item"><h3>豐富知識庫</h3><p>背後整合教育局、衞生署、社署等部門指引，係 Haidi 嘅「腦」——唔係普通資訊頁，而係支撐個人化服務嘅根基。</p></div>
   </div>
 </section>
 
 <!-- ===== Haidi 專區 ===== -->
 <div class="zone-band haidi" id="haidi">
   <div class="zone-label">Haidi 凱迪</div>
-  <h2>兩條服務線，各針對唔同需要</h2>
+  <h2>一個平台，三層支援</h2>
 </div>
 
 <section>
+  <div class="cards three">
+    <div class="card">
+      <div class="kicker">第一層 · 知識庫</div>
+      <h3>豐富嘅後台知識</h3>
+      <ul>
+        <li>整合教育局、衞生署、社署等指引</li>
+        <li>呢啲係 Haidi 嘅「腦」，唔係放上網俾你逐頁睇</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="kicker">第二層 · 交流</div>
+      <h3>Facebook 家長老師社群</h3>
+      <ul>
+        <li>冼權鋒教授主持</li>
+        <li>家長同老師互相分享、支持</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="kicker">第三層 · 個人化</div>
+      <h3>Haidi 一對一服務</h3>
+      <ul>
+        <li>WhatsApp 一對一，針對你嘅實際情況</li>
+        <li>貼身、即時、個人化建議</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <h2 class="section-title">兩條服務線</h2>
   <div class="cards">
     <div class="card">
       <div class="kicker">0–6 歲 SEN 家長</div>

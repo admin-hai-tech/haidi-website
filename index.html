@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ITM Global Limited · Haidi 凱迪</title>
+<style>
+  :root {
+    --green: #1a7a4a;
+    --green-deep: #145c37;
+    --green-soft: #eaf3ee;
+    --red: #b31b1b;
+    --ink: #1f2a24;
+    --muted: #5c6b62;
+    --surface: #ffffff;
+    --warm: #f7f5f1;
+    --border: #e4ded4;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Heiti TC", sans-serif;
+    color: var(--ink);
+    background: linear-gradient(rgba(255,255,255,0.62), rgba(255,255,255,0.62)),
+                url("assets/watercolor_bg.jpg") center / cover fixed;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  /* Header */
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255,255,255,.96);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(6px);
+  }
+  .header-inner {
+    max-width: 1080px; margin: 0 auto; padding: 14px 24px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand-mark {
+    width: auto; height: 40px; border-radius: 0;
+    background: none; display: block;
+  }
+  .brand-mark img { height: 40px; width: auto; display: block; }
+  .brand-name { font-weight: 700; font-size: 16px; letter-spacing: .5px; }
+  .brand-name .sub { display:block; font-size: 11px; font-weight: 400; color: var(--muted); letter-spacing: 1px; }
+  nav { display: flex; gap: 22px; font-size: 14px; color: var(--muted); }
+  nav a:hover { color: var(--green); }
+  .nav-cta {
+    background: var(--green); color: #fff !important;
+    padding: 8px 16px; border-radius: 8px; font-weight: 600;
+  }
+  .nav-cta:hover { background: var(--green-deep); }
+
+  /* Hero */
+  .hero {
+    max-width: 1080px; margin: 0 auto; padding: 72px 24px 56px;
+    display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center;
+  }
+  .hero h1 {
+    font-size: 44px; line-height: 1.2; letter-spacing: 1px; font-weight: 800;
+    color: var(--ink);
+  }
+  .hero h1 .haidi { color: var(--red); }
+  .hero .tagline { font-size: 19px; color: var(--muted); margin-top: 16px; max-width: 34em; }
+  .hero .principle {
+    margin-top: 24px; padding: 14px 18px; border-left: 3px solid var(--green);
+    background: var(--green-soft); border-radius: 0 10px 10px 0;
+    font-size: 15px; color: var(--green-deep);
+  }
+  .hero-actions { margin-top: 28px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 13px 22px; border-radius: 10px; font-size: 15px; font-weight: 600;
+    transition: background .15s, transform .1s;
+  }
+  .btn-primary { background: var(--green); color: #fff; }
+  .btn-primary:hover { background: var(--green-deep); }
+  .btn-ghost { border: 1.5px solid var(--border); color: var(--ink); background: #fff; }
+  .btn-ghost:hover { border-color: var(--green); color: var(--green); }
+  .hero-visual { display: flex; justify-content: center; }
+  .hero-visual img {
+    width: 100%; max-width: 380px; border-radius: 18px;
+    box-shadow: 0 18px 44px rgba(20,60,40,.14);
+  }
+
+  /* Zone band headers */
+  .zone-band { color: #fff; text-align: center; padding: 40px 24px; }
+  .zone-band.itm { background: linear-gradient(180deg, #145c37, #1a7a4a); }
+  .zone-band.haidi { background: var(--red); }
+  .zone-band .zone-label { font-size: 16px; font-weight: 800; letter-spacing: 2px; opacity: 1; text-transform: uppercase; }
+  .zone-band h2 { font-size: 26px; font-weight: 700; margin-top: 10px; opacity: .96; }
+
+  /* Section */
+  section { max-width: 1080px; margin: 0 auto; padding: 56px 24px; }
+  .section-label {
+    font-size: 12px; font-weight: 700; letter-spacing: 2px;
+    color: var(--green); text-transform: uppercase;
+  }
+  .section-title { font-size: 28px; font-weight: 800; margin-top: 8px; letter-spacing: .5px; }
+  .section-desc { color: var(--muted); margin-top: 10px; max-width: 40em; }
+
+  .about-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
+  .about-item h3 { font-size: 17px; margin-bottom: 6px; }
+  .about-item p { color: var(--muted); font-size: 14.5px; }
+
+  /* Timeline */
+  .timeline { margin-top: 32px; }
+  .timeline .tl-item {
+    display: grid; grid-template-columns: 100px 1fr; gap: 20px;
+    padding: 16px 0; border-bottom: 1px solid var(--border);
+  }
+  .timeline .tl-year { font-weight: 800; color: var(--green); font-size: 18px; }
+  .timeline .tl-body p { color: var(--muted); font-size: 14.5px; }
+
+  /* Projects */
+  .subsection-title { font-size: 18px; font-weight: 800; margin-top: 32px; }
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 16px; }
+  .project-card {
+    background: rgba(255,255,255,.88); border: 1px solid var(--border);
+    border-radius: 14px; overflow: hidden;
+  }
+  .project-card img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+  .project-card .caption { padding: 14px 18px; }
+  .project-card .caption h4 { font-size: 16px; margin-bottom: 2px; }
+  .project-card .caption p { color: var(--muted); font-size: 13.5px; }
+
+  /* Gallery placeholder */
+  .gallery {
+    margin-top: 28px; border: 1.5px dashed rgba(26,122,74,.4); border-radius: 14px;
+    padding: 40px 24px; text-align: center; color: var(--muted); background: rgba(255,255,255,.82);
+  }
+  .gallery .icon { font-size: 30px; }
+  .gallery h3 { color: var(--ink); margin: 8px 0 6px; }
+  .gallery p { font-size: 14px; }
+  .video-card {
+    background: rgba(255,255,255,.88); border: 1px solid var(--border); border-radius: 14px;
+    padding: 20px; margin-top: 24px; text-align: left;
+  }
+  .video-card video { width: 100%; border-radius: 10px; display: block; background: #000; }
+  .video-card h4 { font-size: 16px; margin-top: 12px; }
+  .video-card p { color: var(--muted); font-size: 13.5px; margin-top: 4px; }
+
+  /* Services */
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 32px; }
+  .card {
+    border: 1px solid var(--border); border-radius: 16px; padding: 28px;
+    background: rgba(255,255,255,.88); transition: box-shadow .15s;
+  }
+  .card:hover { box-shadow: 0 12px 30px rgba(20,60,40,.08); }
+  .card .kicker { font-size: 12px; font-weight: 700; color: var(--green); letter-spacing: 1px; }
+  .card h3 { font-size: 20px; margin: 8px 0 10px; }
+  .card ul { list-style: none; }
+  .card li { position: relative; padding-left: 18px; margin: 8px 0; color: var(--muted); font-size: 14.5px; }
+  .card li::before { content: "—"; position: absolute; left: 0; color: var(--green); }
+
+  /* Professor */
+  .prof-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 32px; }
+  .prof-card {
+    background: rgba(255,255,255,.88); border: 1px solid var(--border); border-radius: 14px; padding: 24px;
+  }
+  .prof-card h3 { font-size: 18px; margin-bottom: 6px; }
+  .prof-card p { color: var(--muted); font-size: 14.5px; }
+  .prof-note { margin-top: 22px; font-size: 13.5px; color: var(--muted); }
+
+  /* CTA */
+  .cta { text-align: center; }
+  .cta h2 { font-size: 30px; font-weight: 800; }
+  .cta p { color: var(--muted); margin: 12px 0 26px; }
+  .cta .wa {
+    font-size: 18px; font-weight: 700; color: var(--green); letter-spacing: 1px;
+  }
+
+  /* Footer */
+  footer { background: var(--red); color: #fff; text-align: center; padding: 18px 24px; font-size: 13.5px; letter-spacing: 1px; }
+  footer a { color: #fff; text-decoration: underline; }
+
+  @media (max-width: 820px) {
+    .hero { grid-template-columns: 1fr; padding-top: 44px; }
+    .hero h1 { font-size: 34px; }
+    .cards, .prof-grid, .about-grid { grid-template-columns: 1fr; }
+    nav { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-mark"><img src="assets/logo.png" alt="Haidi 展能平台"></div>
+      <div class="brand-name">ITM Global · Haidi 凱迪<span class="sub">香港 SEN 展能平台</span></div>
+    </div>
+    <nav>
+      <a href="#itm">關於 ITM</a>
+      <a href="#haidi">Haidi 服務</a>
+      <a href="#contact" class="nav-cta">免費試用</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div>
+    <h1><span class="haidi">Haidi 凱迪</span><br>陪住香港 SEN 家庭同老師</h1>
+    <p class="tagline">專為香港特殊教育需要而設嘅 AI 支援平台——由家長到老師，由早期介入到 IEP，一站提供貼心、專業、即時嘅支援。</p>
+    <div class="principle">人機協同智能 —— 科技加持專業，唔係取代人。AI 係助手，專業判斷始終由人。</div>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://wa.me/85298732733">WhatsApp Haidi</a>
+      <a class="btn btn-ghost" href="#haidi">了解服務</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <img src="assets/hero_watercolor.jpg" alt="媽媽同小朋友一齊閱讀嘅溫馨畫面">
+  </div>
+</div>
+
+<!-- ===== ITM 專區 ===== -->
+<div class="zone-band itm" id="itm">
+  <div class="zone-label">ITM Global Limited · Est. 1999</div>
+  <h2>廿七年，一路以科技服務香港</h2>
+</div>
+
+<section>
+  <p class="section-desc">ITM Global Limited 自 1999 年創立，紮根香港。今日，我哋將呢份經驗注入 Haidi——一個人機協同嘅 AI 助手。</p>
+  <div class="about-grid">
+    <div class="about-item"><h3>1999 年創立</h3><p>廿七年本地科技服務底蘊，唔係一夜爆紅嘅新創。</p></div>
+    <div class="about-item"><h3>專業把關</h3><p>由冼權鋒教授等特殊教育專業人士主持社群、提供指導。</p></div>
+    <div class="about-item"><h3>香港優先</h3><p>先做好香港，服務本地家長、老師同學校。</p></div>
+  </div>
+
+  <div class="subsection-title">參與嘅大型基建項目</div>
+  <div class="projects">
+    <div class="project-card">
+      <img src="assets/airport.jpg" alt="赤鱲角機場水彩插畫">
+      <div class="caption">
+        <h4>赤鱲角機場項目</h4>
+        <p>Chek Lap Kok Airport</p>
+      </div>
+    </div>
+    <div class="project-card">
+      <img src="assets/mtr.jpg" alt="港鐵水彩插畫">
+      <div class="caption">
+        <h4>港鐵項目</h4>
+        <p>Hong Kong MTR</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-year">1999</div>
+      <div class="tl-body"><p>ITM Global Limited 喺香港成立。</p></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">至今</div>
+      <div class="tl-body"><p>廿七年服務香港，橫跨多個科技領域。</p></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">今日</div>
+      <div class="tl-body"><p>推出 Haidi——香港 SEN 展能 AI 平台。</p></div>
+    </div>
+  </div>
+
+  <div class="gallery">
+    <div class="icon">🖼️</div>
+    <h3>公司沿革相片／錄影</h3>
+    <p>ITM 廿七年嘅歷史相片同錄影，整理後會喺呢度展示。</p>
+  </div>
+</section>
+
+<!-- ===== Haidi 專區 ===== -->
+<div class="zone-band haidi" id="haidi">
+  <div class="zone-label">Haidi 凱迪</div>
+  <h2>兩條服務線，各針對唔同需要</h2>
+</div>
+
+<section>
+  <div class="cards">
+    <div class="card">
+      <div class="kicker">0–6 歲 SEN 家長</div>
+      <h3>早期介入 · 家居為本</h3>
+      <ul>
+        <li>早期介入建議，把握黃金發展期</li>
+        <li>情緒同行為處理方法</li>
+        <li>家居訓練活動，每日做得到</li>
+        <li>理解評估報告，轉介專業支援</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="kicker">P1–S6 學校教師</div>
+      <h3>文書減負 · 差異化教學</h3>
+      <ul>
+        <li>整合 IEP，幾份報告合一</li>
+        <li>差異化教材＋社交故事模板</li>
+        <li>跨專業進度摘要，慳返文書時間</li>
+        <li>對齊《特殊學校課程指引》</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Community</div>
+  <h2 class="section-title">冼權鋒教授主持社群</h2>
+  <p class="section-desc">兩個 Facebook 交流群，由教育大學冼權鋒教授主持，家長同老師可以互相交流、向專業請教。</p>
+  <div class="prof-grid">
+    <div class="prof-card">
+      <h3>家長交流群</h3>
+      <p>俾 0–6 歲 SEN 小朋友嘅家長，分享經驗、互相支持、請教專業意見。</p>
+    </div>
+    <div class="prof-card">
+      <h3>教師及 SENCO 交流群</h3>
+      <p>俾特殊教育老師同統籌主任，交流教學法、文書技巧同最新資源。</p>
+    </div>
+  </div>
+  <p class="prof-note">除咗 Facebook，WhatsApp 智能助手 Haidi 提供一對一 AI 支援，七日免費試用。</p>
+</section>
+
+<section style="padding-top:0;">
+  <div class="gallery">
+    <div class="icon">🎬</div>
+    <h3>Haidi 影片資源</h3>
+    <p>宣傳片同介紹影片（Key Mama 系列等）整理後會喺呢度展示。</p>
+  </div>
+  <div class="video-card">
+    <video controls preload="metadata" poster="assets/hero_watercolor.jpg">
+      <source src="assets/haidi_promo.mp4" type="video/mp4">
+    </video>
+    <h4>Haidi 宣傳片</h4>
+    <p>認識 Haidi——香港 SEN 展能平台，陪住家長同老師。</p>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <h2>開始同 Haidi 傾偈</h2>
+  <p>七日免費試用，試啱先考慮收費。月費 HK$88／年費 HK$880。</p>
+  <p class="wa">WhatsApp：852 9873 2733</p>
+  <div class="hero-actions" style="justify-content:center; margin-top:20px;">
+    <a class="btn btn-primary" href="https://wa.me/85298732733">WhatsApp Haidi</a>
+  </div>
+</section>
+
+<footer>
+  ITM Global Limited (Est. 1999) · <a href="https://wa.me/85298732733">WhatsApp 852 9873 2733</a>
+</footer>
+
+</body>
+</html>

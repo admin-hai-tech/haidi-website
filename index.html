@@ -59,6 +59,7 @@
   .hero {
     max-width: 1080px; margin: 0 auto; padding: 72px 24px 56px;
     display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center;
+    position: relative;
   }
   .hero h1 {
     font-size: 44px; line-height: 1.2; letter-spacing: 1px; font-weight: 800;
@@ -88,9 +89,17 @@
   }
 
   /* Zone band headers */
-  .zone-band { color: #fff; text-align: center; padding: 40px 24px; }
-  .zone-band.itm { background: linear-gradient(180deg, #145c37, #1a7a4a); }
-  .zone-band.haidi { background: var(--red); }
+  .zone-band { color: #fff; text-align: center; padding: 40px 24px; position: relative; }
+  .zone-band.itm {
+    background:
+      linear-gradient(rgba(16,58,37,.5), rgba(22,90,52,.5)),
+      url("assets/pattern_sunflower.jpg") center/cover;
+  }
+  .zone-band.haidi {
+    background:
+      linear-gradient(rgba(143,18,18,.5), rgba(194,38,38,.5)),
+      url("assets/pattern_strawberry.jpg") center/cover;
+  }
   .zone-band .zone-label { font-size: 16px; font-weight: 800; letter-spacing: 2px; opacity: 1; text-transform: uppercase; }
   .zone-band h2 { font-size: 26px; font-weight: 700; margin-top: 10px; opacity: .96; }
 
@@ -206,6 +215,18 @@
     object-fit: cover;
     opacity: .75;
   }
+  .corner-flower {
+    position: absolute;
+    pointer-events: none;
+    z-index: 0;
+    opacity: .85;
+    line-height: 0;
+  }
+  .corner-flower img {
+    display: block;
+    -webkit-mask-image: radial-gradient(ellipse at center, rgba(0,0,0,.95) 42%, rgba(0,0,0,0) 74%);
+    mask-image: radial-gradient(ellipse at center, rgba(0,0,0,.95) 42%, rgba(0,0,0,0) 74%);
+  }
 
   @media (max-width: 820px) {
     .hero { grid-template-columns: 1fr; padding-top: 44px; }
@@ -235,6 +256,7 @@
 </header>
 
 <div class="hero">
+  <div class="corner-flower" style="bottom:-8px; right:-8px; width:240px; opacity:.8;"><img src="assets/monet_hibiscus_red.png" alt="" style="width:100%;"></div>
   <div>
     <h1><span class="haidi">Haidi 凱迪</span><br>陪伴香港 SEN 家庭與老師</h1>
     <p class="tagline">專為香港 SEN 生態而設的 AI 支援平台——由 0–6 歲家長到 P1–S6 學校教師，由早期家居支援到 IEP 文書協作，一站提供貼心、專業、即時的支援。</p>
@@ -330,7 +352,8 @@
 
 <div class="wc-divider"><img src="assets/watercolor_divider.png" alt=""></div>
 
-<section style="padding-top:0;">
+<section style="padding-top:0; position:relative;">
+  <div class="corner-flower" style="bottom:0; right:0; width:230px; opacity:.75;"><img src="assets/monet_lotus.png" alt="" style="width:100%;"></div>
   <div class="section-label">Community</div>
   <h2 class="section-title">冼權鋒教授主持社群</h2>
   <p class="section-desc">兩個 Facebook 交流群，由教育大學冼權鋒教授主持，家長與老師可以互相交流、向專業請教。</p>
@@ -394,7 +417,8 @@
 
 <div class="wc-divider"><img src="assets/watercolor_divider.png" alt=""></div>
 
-<section class="cta" id="contact">
+<section class="cta" id="contact" style="position:relative;">
+  <div class="corner-flower" style="top:0; right:0; width:210px; transform:scaleX(-1); opacity:.8;"><img src="assets/monet_hibiscus_orange.png" alt="" style="width:100%;"></div>
   <h2>開始與 Haidi 對話</h2>
 
   <div class="cards" style="text-align:left; margin-bottom:24px;">
@@ -419,7 +443,8 @@
 
 <div class="wc-divider"><img src="assets/watercolor_divider.png" alt=""></div>
 
-<section class="contact" id="contact-us" style="padding:60px 20px; background:var(--surface); text-align:center;">
+<section class="contact" id="contact-us" style="padding:60px 20px; background:var(--surface); text-align:center; position:relative;">
+  <div class="corner-flower" style="bottom:0; left:0; width:250px; opacity:.85;"><img src="assets/monet_yellowbells.png" alt="" style="width:100%;"></div>
   <div class="zone-label" style="color:var(--accent); font-size:13px; letter-spacing:2px; font-weight:700; margin-bottom:8px;">CONTACT US</div>
   <h2 style="margin-bottom:32px;">聯絡我們</h2>
 

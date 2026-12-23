@@ -81,11 +81,13 @@
   .btn-primary:hover { background: var(--green-deep); }
   .btn-ghost { border: 1.5px solid var(--border); color: var(--ink); background: #fff; }
   .btn-ghost:hover { border-color: var(--green); color: var(--green); }
-  .hero-visual { display: flex; justify-content: center; }
+  .hero-visual { display: flex; flex-direction: column; gap: 16px; justify-content: center; align-items: center; }
   .hero-visual img {
-    width: 100%; max-width: 380px; border-radius: 18px;
+    width: 100%; max-width: 330px; border-radius: 18px;
     box-shadow: 0 18px 44px rgba(20,60,40,.14);
   }
+  .hero-fig { margin: 0; text-align: center; }
+  .hero-fig figcaption { margin-top: 8px; font-size: 13.5px; color: var(--muted); font-weight: 600; }
 
   /* Zone band headers */
   .zone-band { color: #fff; text-align: center; padding: 40px 24px; position: relative; }
@@ -219,7 +221,14 @@
       </div>
     </div>
     <div class="hero-visual">
-      <img src="assets/hero_watercolor.jpg" alt="媽媽與小朋友一同閱讀的溫馨畫面">
+      <figure class="hero-fig">
+        <img src="assets/hero_watercolor.jpg" alt="媽媽與小朋友一同閱讀的溫馨畫面">
+        <figcaption>支援 0–6 歲家長</figcaption>
+      </figure>
+      <figure class="hero-fig">
+        <img src="assets/hero_teacher.jpg" alt="老師與中學 SEN 學生的一對一支援畫面">
+        <figcaption>支援 P1–S6 教師及 SENCO</figcaption>
+      </figure>
     </div>
   </div>
 </div>

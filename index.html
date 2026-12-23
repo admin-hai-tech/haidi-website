@@ -99,6 +99,8 @@
 
   /* Section */
   section { max-width: 1080px; margin: 0 auto; padding: 56px 24px; }
+  html { scroll-behavior: smooth; }
+  .video-card[id] { scroll-margin-top: 80px; }
   .section-label {
     font-size: 12px; font-weight: 700; letter-spacing: 2px;
     color: var(--green); text-transform: uppercase;
@@ -383,7 +385,7 @@
     <h4>Haidi 介紹短片 — 教師及 SENCO</h4>
     <p>為特殊教育老師及統籌主任的服務介紹。</p>
   </div>
-  <div class="video-card">
+  <div class="video-card" id="teacher-service">
     <video controls preload="metadata" poster="assets/teacher_service_poster.jpg">
       <source src="assets/teacher_service.mp4" type="video/mp4">
     </video>
@@ -425,7 +427,7 @@
     <h4>學生資料保密機制及家長使用說明（家長適用）</h4>
     <p>為 0–6 歲家長而設：了解上傳檔案點自動脫敏、原件即時銷毀，以及 Haidi 如何幫你處理評估報告、家居訓練。</p>
   </div>
-  <div class="video-card">
+  <div class="video-card" id="privacy-teacher">
     <video controls preload="metadata" poster="assets/privacy_intro_poster.jpg">
       <source src="assets/privacy_intro.mp4" type="video/mp4">
     </video>

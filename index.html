@@ -191,6 +191,23 @@
     .cards, .cards.three, .prof-grid, .about-grid { grid-template-columns: 1fr; }
     nav { display: none; }
   }
+
+  .wa-float {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    width: 62px;
+    height: 62px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 16px rgba(0,0,0,.28);
+    z-index: 999;
+    transition: transform .2s ease;
+  }
+  .wa-float:hover { transform: scale(1.08); }
 </style>
 </head>
 <body>
@@ -575,6 +592,12 @@
 <footer>
   ITM Global Limited (Est. 1999) · <a href="https://wa.me/85298732733">WhatsApp 852 9873 2733</a>
 </footer>
+
+<a class="wa-float" href="https://wa.me/85298732733?text=你好Haidi" target="_blank" rel="noopener" aria-label="WhatsApp Haidi">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="34" height="34" fill="#fff">
+    <path d="M16.004 3.6C9.15 3.6 3.6 9.15 3.6 16c0 2.19.57 4.32 1.66 6.2L3.6 28.4l6.36-1.67a12.36 12.36 0 0 0 6.04 1.54c6.85 0 12.4-5.55 12.4-12.4s-5.55-12.4-12.4-12.4zm0 2.2c5.63 0 10.2 4.57 10.2 10.2s-4.57 10.2-10.2 10.2c-1.86 0-3.68-.5-5.26-1.44l-.37-.22-3.77.99 1-3.68-.24-.38A10.13 10.13 0 0 1 5.8 16c0-5.63 4.57-10.2 10.2-10.2zm-3.8 5.34c-.24 0-.63.09-.96.45-.33.36-1.26 1.23-1.26 3s1.29 3.48 1.47 3.72c.18.24 2.54 3.88 6.15 5.44.86.37 1.53.6 2.05.76.86.27 1.64.23 2.26.14.69-.1 2.12-.87 2.42-1.71.3-.84.3-1.56.21-1.71-.09-.15-.33-.24-.69-.42-.36-.18-2.12-1.05-2.45-1.17-.33-.12-.57-.18-.81.18-.24.36-.93 1.17-1.14 1.41-.21.24-.42.27-.78.09-.36-.18-1.52-.56-2.89-1.78-1.07-.95-1.79-2.13-2-2.49-.21-.36-.02-.55.16-.73.16-.16.36-.42.54-.63.18-.21.24-.36.36-.6.12-.24.06-.45-.03-.63-.09-.18-.81-1.95-1.11-2.67-.29-.7-.59-.6-.81-.61l-.78-.01z"/>
+  </svg>
+</a>
 
 </body>
 </html>

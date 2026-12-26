@@ -23,6 +23,7 @@
       <a href="principals.html">校長專區</a>
       <a href="knowledge-base.html">知識庫</a>
       <a href="privacy.html">私隱</a>
+      <a href="resources.html">資源中心</a>
       <a href="contact.html" class="nav-cta">預約示範</a>
     </nav>
   </div>
@@ -48,6 +49,52 @@
   </div>
 </section>
 
+<section style="padding-top:0;">
+  <div class="section-label">De-identification Demo</div>
+  <h2 class="section-title">去識別化示範：由學校原始紀錄到 Haidi 個案紀錄</h2>
+  <p class="section-desc">以下示例只使用虛構資料，並非任何真實學生紀錄。</p>
+  <div class="cards" style="margin-top:22px;">
+    <div class="card">
+      <div class="kicker">遮蔽前（學校原始紀錄示例）</div>
+      <ul>
+        <li>學生姓名：John Wong</li>
+        <li>中文姓名：Wong Chun Ming</li>
+        <li>學校：ABC Special Primary School</li>
+        <li>班別：P2A</li>
+        <li>家長：Mrs. Wong</li>
+        <li>電話：1234 5678</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="kicker">Haidi 處理及儲存的版本</div>
+      <ul>
+        <li>學生代號：S-001</li>
+        <li>年齡：7 歲</li>
+        <li>年級組別：Primary 2</li>
+        <li>學校類別：特殊學校</li>
+        <li>家長：his mother</li>
+        <li>電話：[PHONE REDACTED]</li>
+      </ul>
+    </div>
+  </div>
+  <div class="cards" style="margin-top:22px;">
+    <div class="card">
+      <div class="kicker">系統移除的直接識別資料</div>
+      <p style="color:var(--muted); font-size:14.5px;">姓名、中文姓名、學校名稱、班別、家長姓名及電話號碼。</p>
+    </div>
+    <div class="card">
+      <div class="kicker">系統保留的支援資料</div>
+      <p style="color:var(--muted); font-size:14.5px;">年齡、年級組別、診斷類別、治療及支援紀錄、IEP 目標、行為及學習觀察。相關資料只以代號 S-001 連結。</p>
+    </div>
+  </div>
+  <div class="example-box" style="margin-top:22px;">
+    <div class="lbl">處理原則</div>
+    <p>Haidi 後端只保留代號化個案紀錄。未經遮蔽的暫存訊息在完成去識別化後即時清除，不寫入長期資料庫，亦不會送入 AI 模型。學校原有文件及 WhatsApp 平台本身之訊息紀錄，由學校及相關平台按各自政策保存。</p>
+  </div>
+  <p style="margin-top:18px;"><a href="assets/haidi-deid-demo.docx" download style="color:var(--green); font-weight:600;">下載示範文件：《Haidi 學生資料去識別化示範》（只含虛構資料）</a></p>
+</section>
+
+
 <div class="cta-band">
   <h2>進一步了解私隱安排</h2>
   <p>示範中會詳述代號化、遮蔽及權限設定。</p>
@@ -61,6 +108,7 @@
     <a href="principals.html">校長專區</a>
     <a href="knowledge-base.html">知識庫</a>
     <a href="privacy.html">私隱</a>
+    <a href="resources.html">資源中心</a>
     <a href="pilot.html">推行試點</a>
     <a href="about.html">關於 ITM</a>
     <a href="contact.html">聯絡</a>

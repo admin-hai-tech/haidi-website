@@ -471,6 +471,8 @@
   <div class="section-label">Video Library</div>
   <h2 class="section-title">短片庫</h2>
   <p style="color:var(--muted); font-size:17px; margin-top:8px;">歡迎瀏覽 <a href="https://www.facebook.com/senplatform" target="_blank" rel="noopener" style="color:var(--green); text-decoration:underline;">facebook.com/senplatform</a>，分享轉發。</p>
+  <input id="videoSearch" type="text" placeholder="🔍 搜尋短片（例如：讀寫障礙、ADHD、自閉症）" style="width:100%; max-width:480px; margin-top:16px; padding:12px 16px; font-size:16px; border:1px solid var(--border); border-radius:10px; color:var(--ink); background:#fff;" oninput="filterVideos(this.value)">
+  <div id="videoGrid">
 
   <div class="video-card">
     <video controls preload="metadata" poster="assets/einstein_story_poster.jpg">
@@ -551,7 +553,20 @@
     <h4>教學資源樣本 — 藍色杯變綠色杯</h4>
     <p>「藍色杯變綠色杯，轉一轉就得」：引導小朋友靈活思考，唔好死守執着。</p>
   </div>
+  </div>
 </section>
+
+<script>
+function filterVideos(q) {
+  q = q.trim().toLowerCase();
+  const grid = document.getElementById('videoGrid');
+  const cards = grid.querySelectorAll('.video-card');
+  cards.forEach(card => {
+    const txt = (card.textContent || '').toLowerCase();
+    card.style.display = (!q || txt.includes(q)) ? '' : 'none';
+  });
+}
+</script>
 
 
 

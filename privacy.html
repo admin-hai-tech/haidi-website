@@ -22,9 +22,10 @@
       <a href="teachers.html">教師及 SENCO</a>
       <a href="principals.html">校長專區</a>
       <a href="knowledge-base.html">知識庫</a>
-      <a href="privacy.html">私隱</a>
+      <a href="privacy.html" class="active">私隱</a>
       <a href="resources.html">資源中心</a>
-      <a href="contact.html" class="nav-cta">歡迎7天試用</a>
+      <a href="about.html">關於 ITM</a>
+      <a href="https://wa.me/85298732733?text=你好Haidi，想申請7天試用" class="nav-cta" target="_blank" rel="noopener">WhatsApp 申請 7日試用</a>
     </nav>
   </div>
 </header>
@@ -37,90 +38,33 @@
 </div>
 
 <section>
-  <div class="cards">
-    <div class="card"><div class="kicker">一、代號化處理</div><h3>以代號建立紀錄</h3><p>學校為學生分配代號，例如 S-001；Haidi 以代號處理個案，不以全名建立長期紀錄。</p></div>
-    <div class="card"><div class="kicker">二、個人識別資料遮蔽</div><h3>送入模型前自動遮蔽</h3><p>姓名、學校、班別、家長姓名及電話號碼等直接識別資料，於送入 AI 模型前自動遮蔽；僅保留年齡、年級組別、診斷類別及支援需要等必要資訊。</p></div>
-    <div class="card"><div class="kicker">三、資料最小化</div><h3>只收集所需資料</h3><p>只收集提供服務所需的資料。</p></div>
-    <div class="card"><div class="kicker">四、儲存與存取</div><h3>加密及權限管理</h3><p>資料加密儲存；按角色設定存取權限；學校可要求檢視、修正或刪除紀錄。</p></div>
-    <div class="card"><div class="kicker">五、不出售及不訓練公共模型</div><h3>資料不作其他用途</h3><p>學生或家庭資料不會出售，亦不會用於訓練公共模型。</p></div>
-    <div class="card"><div class="kicker">六、清晰專業界線</div><h3>不作診斷或臨床建議</h3><ul>
-      <li>不作診斷、不處方藥物、不作臨床風險評估</li>
-      <li>遇醫療、診斷、自傷或傷人風險、懷疑虐待或複雜多重障礙情況，提示轉介教育心理學家或相關專業人士</li></ul></div>
-  </div>
+  <div class="section-label">De-identification</div>
+  <h2 class="section-title">代號化與遮蔽</h2>
+  <p class="section-desc">學生以代號（S-code）處理，教師以代號（T-code）識別。所有直接識別資料——真實姓名、學校名稱、班別、家長姓名、電話號碼——在送入 AI 模型前自動遮蔽或移除；學校可先核對遮蔽版本才進入分析。</p>
 </section>
 
 <section style="padding-top:0;">
-  <div class="section-label">De-identification Demo</div>
-  <h2 class="section-title">去識別化示範：由學校原始紀錄到 Haidi 個案紀錄</h2>
-  <p class="section-desc">以下示例只使用虛構資料，並非任何真實學生紀錄。</p>
-  <div class="cards" style="margin-top:22px;">
-    <div class="card">
-      <div class="kicker">遮蔽前（學校原始紀錄示例）</div>
-      <ul>
-        <li>學生姓名：John Wong</li>
-        <li>中文姓名：Wong Chun Ming</li>
-        <li>學校：ABC Special Primary School</li>
-        <li>班別：P2A</li>
-        <li>家長：Mrs. Wong</li>
-        <li>電話：1234 5678</li>
-      </ul>
-    </div>
-    <div class="card">
-      <div class="kicker">Haidi 處理及儲存的版本</div>
-      <ul>
-        <li>學生代號：S-001</li>
-        <li>年齡：7 歲</li>
-        <li>年級組別：Primary 2</li>
-        <li>學校類別：特殊學校</li>
-        <li>家長：his mother</li>
-        <li>電話：[PHONE REDACTED]</li>
-      </ul>
-    </div>
-  </div>
-  <div class="cards" style="margin-top:22px;">
-    <div class="card">
-      <div class="kicker">系統移除的直接識別資料</div>
-      <p style="color:var(--muted); font-size:14.5px;">姓名、中文姓名、學校名稱、班別、家長姓名及電話號碼。</p>
-    </div>
-    <div class="card">
-      <div class="kicker">系統保留的支援資料</div>
-      <p style="color:var(--muted); font-size:14.5px;">年齡、年級組別、診斷類別、治療及支援紀錄、IEP 目標、行為及學習觀察。相關資料只以代號 S-001 連結。</p>
-    </div>
-  </div>
-  <div class="example-box" style="margin-top:22px;">
-    <div class="lbl">處理原則</div>
-    <p>Haidi 的長期資料庫只儲存代號化紀錄。若訊息或檔案中出現真實姓名、學校名稱、班別或電話號碼，系統會於送入 AI 模型前自動遮蔽；未遮蔽的暫存內容在完成去識別化後即時清除。學校原有文件及 WhatsApp 平台本身之紀錄，仍由學校及平台按各自政策保存。</p>
-  </div>
-  <p style="margin-top:18px;"><a href="assets/haidi-deid-demo.pdf" download style="color:var(--green); font-weight:600;">下載示範文件：《Haidi 學生資料去識別化示範》（只含虛構資料）</a></p>
+  <div class="section-label">PDPO</div>
+  <h2 class="section-title">符合 PDPO 要求</h2>
+  <p class="section-desc">符合香港《個人資料（私隱）條例》（PDPO）要求，實行資料最小化，不作商業出售或用於模型訓練。</p>
 </section>
-
 
 <section style="padding-top:0;">
-  <div class="section-label">During Testing</div>
-  <h2 class="section-title">測試期間的安排</h2>
-  <div class="cards">
-    <div class="card"><div class="kicker">遮蔽版本可檢視</div><h3>核對後才進入分析</h3><p>測試期間，學校資訊科技人員可核對遮蔽後版本，確認準確後才進入分析流程。</p></div>
-    <div class="card"><div class="kicker">原始副本嚴格處理</div><h3>只供測試，不長期保留</h3><p>原始文件僅供測試之用，測試完成後即行刪除，不寫入長期資料庫；代號化紀錄則按政策保留。</p></div>
-  </div>
+  <div class="section-label">Boundaries</div>
+  <h2 class="section-title">專業界線</h2>
+  <p class="section-desc">Haidi 不作診斷、不處方、不作風險評估。遇醫療、診斷、自傷或傷人風險、多重障礙疊加或超出範圍情況，提示轉介教育心理學家或相關專業人士。</p>
 </section>
-
 
 <section style="padding-top:0;">
-  <div class="section-label">Subject Access</div>
-  <h2 class="section-title">資料查閱、更正與刪除</h2>
-  <div class="cards">
-    <div class="card"><div class="kicker">一、查閱</div><h3>可檢視個案紀錄</h3><p>學校可要求檢視所屬學生的代號化紀錄及審計日誌。</p></div>
-    <div class="card"><div class="kicker">二、更正</div><h3>7 個工作天內處理</h3><p>如發現紀錄有誤，學校可提出更正，Haidi 開通團隊會於 7 個工作天內處理。</p></div>
-    <div class="card"><div class="kicker">三、刪除</div><h3>含備份同步清除</h3><p>學校可要求刪除個案紀錄，包括長期資料庫及備份內的代號化紀錄。刪除請求會同步套用至備份，於下一個備份週期內完成清除。</p></div>
-    <div class="card"><div class="kicker">四、測試期安排</div><h3>IT 可核對遮蔽版本</h3><p>測試期間，學校資訊科技人員可核對遮蔽後版本，確認準確後才進入分析流程。</p></div>
-  </div>
+  <div class="section-label">Principle</div>
+  <h2 class="section-title">處理原則</h2>
+  <p class="section-desc">Haidi 的長期資料庫只儲存代號化紀錄。若訊息或檔案中出現真實姓名、學校名稱、班別或電話號碼，系統會於送入 AI 模型前自動遮蔽；未遮蔽的暫存內容在完成去識別化後即時清除。學校原有文件及 WhatsApp 平台本身之紀錄，仍由學校及平台按各自政策保存。</p>
 </section>
-
 
 <div class="cta-band">
-  <h2>進一步了解私隱安排</h2>
-  <p>示範中會詳述代號化、遮蔽及權限設定。</p>
-  <a class="btn" href="contact.html">歡迎7天試用</a>
+  <h2>索取完整私隱文件</h2>
+  <p>前往資源中心下載，或直接聯絡開通團隊。</p>
+  <a class="btn" href="resources.html">前往資源中心</a>
 </div>
 <footer>
   <div class="page-footer-links">
@@ -129,11 +73,9 @@
     <a href="teachers.html">教師及 SENCO</a>
     <a href="principals.html">校長專區</a>
     <a href="knowledge-base.html">知識庫</a>
-    <a href="privacy.html">私隱</a>
+    <a href="privacy.html">私隱與安全</a>
     <a href="resources.html">資源中心</a>
-    <a href="pilot.html">推行試點</a>
     <a href="about.html">關於 ITM</a>
-    <a href="contact.html">聯絡</a>
   </div>
   <div>ITM Global Limited (Est. 1999) · <a href="https://wa.me/85298732733">WhatsApp 852 9873 2733</a></div>
 </footer>

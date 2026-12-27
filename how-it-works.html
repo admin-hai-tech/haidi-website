@@ -18,43 +18,60 @@
     </div>
     <nav>
       <a href="index.html">首頁</a>
-      <a href="how-it-works.html">運作流程</a>
+      <a href="how-it-works.html" class="active">運作流程</a>
       <a href="teachers.html">教師及 SENCO</a>
       <a href="principals.html">校長專區</a>
       <a href="knowledge-base.html">知識庫</a>
       <a href="privacy.html">私隱</a>
       <a href="resources.html">資源中心</a>
-      <a href="contact.html" class="nav-cta">歡迎7天試用</a>
+      <a href="about.html">關於 ITM</a>
+      <a href="https://wa.me/85298732733?text=你好Haidi，想申請7天試用" class="nav-cta" target="_blank" rel="noopener">WhatsApp 申請 7日試用</a>
     </nav>
   </div>
 </header>
 
 <div class="page-hero">
   <div class="page-hero-inner">
-    <h1>多方輸入，單一學生代號，一份完整個案</h1>
+    <h1>由零散輸入到一份完整個案</h1>
     <p class="tagline">每一位教職員提交自己負責的部分，Haidi 按學生代號自動歸戶、檢查缺漏，並整合成完整個案報告。</p>
   </div>
 </div>
 
 <section>
-  <h2 class="section-title">運作流程</h2>
-  <div class="cards">
-    <div class="card"><div class="kicker">一、輸入類別</div><h3>各類紀錄均可提交</h3><ul>
-      <li>課堂觀察（文字或語音）</li><li>治療紀錄（文字或相片）</li><li>家長溝通</li><li>事件或行為紀錄</li><li>現有 IEP 或評估報告</li></ul>
-      <p style="color:var(--muted); font-size:14px; margin-top:6px;">每項輸入均標示學生代號。</p></div>
-    <div class="card"><div class="kicker">二、歸戶機制</div><h3>自動歸入同一檔案</h3><ul>
-      <li>所有輸入歸入同一學生代號</li><li>記錄多位教師或治療師的提交</li><li>保留角色及時間戳</li></ul></div>
-    <div class="card"><div class="kicker">三、完整性檢查</div><h3>識別缺失部分</h3><ul>
-      <li>近期沒有家長更新</li><li>近期沒有治療紀錄</li><li>檢視日期後沒有新觀察</li></ul>
-      <p style="color:var(--muted); font-size:14px; margin-top:6px;">於個案會議前提示。</p></div>
-    <div class="card"><div class="kicker">四、整合與報告生成</div><h3>一份完整個案</h3><ul>
-      <li>跨專業摘要</li><li>模式及觸發因素分析</li><li>建議策略及 IEP 草稿</li><li>缺口及跟進問題</li></ul></div>
-    <div class="card"><div class="kicker">五、人手審閱</div><h3>教師或 SENCO 修改</h3><ul>
-      <li>教師及 SENCO 審閱、修改及批准</li><li>系統保存紀錄</li></ul></div>
-  </div>
+  <div class="section-label">Input</div>
+  <h2 class="section-title">輸入類別</h2>
+  <ul class="check-list">
+    <li>課堂觀察（文字或語音）</li>
+    <li>治療紀錄（文字或相片）</li>
+    <li>家長溝通</li>
+    <li>事件或行為紀錄</li>
+    <li>現有 IEP 或評估報告</li>
+  </ul>
+  <p style="color:var(--muted); font-size:14.5px; margin-top:12px;">每項輸入均標示學生代號。Telegram 稍後推出。</p>
 </section>
 
 <section style="padding-top:0;">
+  <div class="section-label">Consolidation</div>
+  <h2 class="section-title">歸戶與完整性檢查</h2>
+  <p class="section-desc">所有輸入歸入同一學生代號，保留提交者角色及時間戳。系統會標示資料缺漏，例如近期沒有家長更新、近期沒有治療紀錄、檢視日期後沒有新觀察，並於個案會議前提示。</p>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Report</div>
+  <h2 class="section-title">報告內容</h2>
+  <ul class="check-list">
+    <li>學生現況摘要</li>
+    <li>跨專業觀察整合</li>
+    <li>行為與學習需要</li>
+    <li>模式及觸發因素分析</li>
+    <li>建議支援策略</li>
+    <li>IEP 目標及短期目標草稿</li>
+    <li>缺口及跟進問題</li>
+  </ul>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Example</div>
   <h2 class="section-title">示例（去識別化）</h2>
   <div class="example-box">
     <div class="lbl">S-001 · 七歲 · 小二 · 自閉症譜系障礙</div>
@@ -66,50 +83,13 @@
 
 <section style="padding-top:0;">
   <div class="section-label">Code System</div>
-  <h2 class="section-title">學生及教師代號系統</h2>
-  <p class="section-desc">Haidi 採用代號制度，作為私隱保障及多方彙整的基礎。</p>
+  <h2 class="section-title">代號系統</h2>
   <div class="cards">
-    <div class="card"><div class="kicker">一、學生代號</div><h3>S-code</h3><p>學校為每名學生分配代號，例如 S-001、S-002。所有觀察、治療紀錄及報告均以學生代號連結。</p></div>
-    <div class="card"><div class="kicker">二、教師代號</div><h3>T-code</h3><p>參與教師以代號識別，例如 T-001 至 T-080，以保留角色及責任歸屬。</p></div>
-    <div class="card"><div class="kicker">三、提交與歸戶</div><h3>標示代號自動歸檔</h3><p>教師提交觀察時標示學生代號，Haidi 自動將內容歸入該學生的個案檔案。</p></div>
-    <div class="card"><div class="kicker">四、遮蔽保障</div><h3>真實資料自動遮蔽</h3><p>若訊息或檔案中出現真實姓名、學校名稱、班別或電話號碼，系統會於送入 AI 模型前自動遮蔽。</p></div>
+    <div class="card"><div class="kicker">學生代號 S-code</div><h3>連結所有紀錄</h3><p>例如 S-001、S-002，連結所有觀察、治療紀錄及報告。</p></div>
+    <div class="card"><div class="kicker">教師代號 T-code</div><h3>保留角色及責任歸屬</h3><p>例如 T-001 至 T-080，以保留角色及責任歸屬。</p></div>
   </div>
+  <p style="color:var(--muted); font-size:14.5px; margin-top:16px;">提交時標示學生代號，系統自動歸檔；若訊息或檔案出現真實姓名、學校名稱、班別或電話號碼，系統於送入 AI 模型前自動遮蔽。</p>
 </section>
-
-
-<section style="padding-top:0;">
-  <div class="section-label">School Activation</div>
-  <h2 class="section-title">學校開通程序</h2>
-  <div class="cards">
-    <div class="card"><div class="kicker">第一步</div><h3>確認名單</h3><p>學校確認參與試行的教師、SENCO 及家長名單。</p></div>
-    <div class="card"><div class="kicker">第二步</div><h3>提供號碼及角色</h3><p>學校向 Haidi 開通團隊提供參與者的 WhatsApp 電話號碼及角色。</p></div>
-    <div class="card"><div class="kicker">第三步</div><h3>分配學生代號</h3><p>學校為學生分配校內代號，例如 S-001、S-002。Haidi 以代號處理個案，不以全名建立長期紀錄。</p></div>
-    <div class="card"><div class="kicker">第四步</div><h3>白名單及開通</h3><p>Haidi 完成號碼白名單及系統開通。</p></div>
-    <div class="card"><div class="kicker">第五步</div><h3>教師簡介及試行</h3><p>學校完成教師簡介及試行安排。新加入教職員或家長首次聯絡 Haidi 時，須核實身分，核對後方會開通個人化支援。</p></div>
-    <div class="card"><div class="kicker">第六步</div><h3>收集回饋</h3><p>試行期間收集教師及 SENCO 回饋，按需要調整報告模板及流程。</p></div>
-  </div>
-</section>
-
-
-<section style="padding-top:0;">
-  <div class="section-label">School-Based Pilot</div>
-  <h2 class="section-title">先導小組試行流程</h2>
-  <p class="section-desc">學校可先以先導小組進行小範圍測試，確認技術及教學效果後，再推展至全校教師。</p>
-  <div class="cards">
-    <div class="card"><div class="kicker">第一步</div><h3>成立先導小組</h3><p>由副校長、資訊科技主任、SENCO 及二至三位教師組成。</p></div>
-    <div class="card"><div class="kicker">第二步</div><h3>技術測試</h3><p>以少量去識別化個案測試文件上傳、辨識、去識別化、綜合分析及時間線整理。</p></div>
-    <div class="card"><div class="kicker">第三步</div><h3>成效檢視</h3><p>比對 Haidi 的綜合結果與校本預期及專業判斷。</p></div>
-    <div class="card"><div class="kicker">第四步</div><h3>全校推展</h3><p>確認技術及流程後，再開放給全體教師測試及使用。</p></div>
-  </div>
-  <p style="margin-top:14px;"><a href="principals.html" style="color:var(--green); font-weight:600;">查看四項技術驗證重點 →</a></p>
-</section>
-
-
-<div class="cta-band">
-  <h2>親身了解整合流程</h2>
-  <p>以一個去識別化個案即場展示，由多方輸入到一份完整報告。</p>
-  <a class="btn" href="contact.html">歡迎7天試用</a>
-</div>
 <footer>
   <div class="page-footer-links">
     <a href="index.html">首頁</a>
@@ -117,11 +97,9 @@
     <a href="teachers.html">教師及 SENCO</a>
     <a href="principals.html">校長專區</a>
     <a href="knowledge-base.html">知識庫</a>
-    <a href="privacy.html">私隱</a>
+    <a href="privacy.html">私隱與安全</a>
     <a href="resources.html">資源中心</a>
-    <a href="pilot.html">推行試點</a>
     <a href="about.html">關於 ITM</a>
-    <a href="contact.html">聯絡</a>
   </div>
   <div>ITM Global Limited (Est. 1999) · <a href="https://wa.me/85298732733">WhatsApp 852 9873 2733</a></div>
 </footer>

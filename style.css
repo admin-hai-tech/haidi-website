@@ -217,7 +217,7 @@
   .page-hero .tagline { font-size: 18px; color: var(--muted); margin-top: 14px; max-width: 42em; }
   .trust-bar {
     display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 26px;
-    font-size: 13.5px; color: var(--muted);
+    font-size: 16px; color: var(--muted);
   }
   .trust-bar span::before { content: "·"; margin-right: 8px; color: var(--green); }
   .step-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 28px; }

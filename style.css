@@ -1,7 +1,7 @@
 
   :root {
-    --green: #1a7a4a;
-    --green-deep: #145c37;
+    --green: #5f8f6b;
+    --green-deep: #4d7a58;
     --green-soft: #eaf3ee;
     --red: #b06050;
     --ink: #1f2a24;
@@ -236,7 +236,7 @@
   .example-box p { color: var(--ink); font-size: 14.5px; margin-top: 6px; }
   .example-box .q { color: var(--muted); }
   .cta-band {
-    background: linear-gradient(180deg, #145c37, #1a7a4a); color: #fff;
+    background: linear-gradient(180deg, #4d7a58, #5f8f6b); color: #fff;
     text-align: center; padding: 56px 24px; margin-top: 8px;
   }
   .cta-band h2 { font-size: 28px; font-weight: 800; }

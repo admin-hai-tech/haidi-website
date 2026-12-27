@@ -17,20 +17,19 @@
       <div class="brand-name"><span class="sub">SEN 個案整合平台 · AI 助手</span></div>
     </div>
     <nav>
-      <a href="index.html" class="active">首頁</a>
-      <a href="how-it-works.html">運作流程</a>
-      <a href="teachers.html">教師及 SENCO</a>
-      <a href="principals.html">校長專區</a>
-      <a href="knowledge-base.html">知識庫</a>
-      <a href="privacy.html">私隱</a>
-      <a href="resources.html">資源中心</a>
-      <a href="about.html">關於 ITM</a>
+      <a href="#home" class="active">首頁</a>
+      <a href="#how-it-works">運作流程</a>
+      <a href="#teachers">教師及 SENCO</a>
+      <a href="#principals">校長專區</a>
+      <a href="#knowledge-base">知識庫</a>
+      <a href="#privacy">私隱</a>
+      <a href="#resources">資源中心</a>
+      <a href="#about">關於 ITM</a>
       <a href="https://wa.me/85298732733?text=你好Haidi，想申請7天試用，我的學校名稱是：" class="nav-cta" target="_blank" rel="noopener">WhatsApp 申請 7日試用</a>
     </nav>
   </div>
 </header>
-
-<div class="page-hero">
+<div id="home" class="page-hero" style="scroll-margin-top:80px;">
   <div class="page-hero-inner">
     <h1>單一學生，多方輸入，<br>一份完整個案。</h1>
     <p class="tagline">多位教師、SENCO 及治療師透過 WhatsApp 各自提交觀察，Haidi 按學生代號自動整合、檢查資料完整性，生成完整個案報告及行動建議，免除重複收集資料的程序。</p>
@@ -77,16 +76,427 @@
   <p>直接以 WhatsApp 聯絡，申請 7 日試用。</p>
   <a class="btn" href="https://wa.me/85298732733?text=你好Haidi，想申請7天試用，我的學校名稱是：" target="_blank" rel="noopener">WhatsApp 申請 7 日試用</a>
 </div>
+
+<!-- ============ how-it-works ============ -->
+<div id="how-it-works" class="page-anchor" style="scroll-margin-top:80px;"></div>
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <h1>由零散輸入到一份完整個案</h1>
+    <p class="tagline">每一位教職員提交自己負責的部分，Haidi 按學生代號自動歸戶、檢查缺漏，並整合成完整個案報告。</p>
+  </div>
+</div>
+
+<section>
+  <div class="section-label">Input</div>
+  <h2 class="section-title">輸入類別</h2>
+  <ul class="check-list">
+    <li>課堂觀察（文字或語音）</li>
+    <li>治療紀錄（文字或相片）</li>
+    <li>家長溝通</li>
+    <li>事件或行為紀錄</li>
+    <li>現有 IEP 或評估報告</li>
+  </ul>
+  <p style="color:var(--muted); font-size:14.5px; margin-top:12px;">每項輸入均標示學生代號。Telegram 稍後推出。</p>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Consolidation</div>
+  <h2 class="section-title">歸戶與完整性檢查</h2>
+  <p class="section-desc">所有輸入歸入同一學生代號，保留提交者角色及時間戳。系統會標示資料缺漏，例如近期沒有家長更新、近期沒有治療紀錄、檢視日期後沒有新觀察，並於個案會議前提示。</p>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Report</div>
+  <h2 class="section-title">報告內容</h2>
+  <ul class="check-list">
+    <li>學生現況摘要</li>
+    <li>跨專業觀察整合</li>
+    <li>行為與學習需要</li>
+    <li>模式及觸發因素分析</li>
+    <li>建議支援策略</li>
+    <li>IEP 目標及短期目標草稿</li>
+    <li>缺口及跟進問題</li>
+  </ul>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Example</div>
+  <h2 class="section-title">示例（去識別化）</h2>
+  <div class="example-box">
+    <div class="lbl">S-001 · 七歲 · 小二 · 自閉症譜系障礙</div>
+    <p><strong>輸入：</strong>班主任 12 月 2 日觀察、言語治療師 12 月紀錄、職業治療師感統建議、家長 12 月 6 日電話紀錄。</p>
+    <p><strong>Haidi 整合重點：</strong>過渡焦慮、聽覺敏感、需要深壓輸入、三字短句、視覺提示有效。</p>
+    <p><strong>生成內容：</strong>個案摘要、建議策略、IEP 目標草稿、待補資料（近期未收到物理治療更新）。</p>
+  </div>
+
+
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Code System</div>
+  <h2 class="section-title">代號系統</h2>
+  <div class="cards">
+    <div class="card"><div class="kicker">學生代號 S-code</div><h3>連結所有紀錄</h3><p>例如 S-001、S-002，連結所有觀察、治療紀錄及報告。</p></div>
+    <div class="card"><div class="kicker">教師代號 T-code</div><h3>保留角色及責任歸屬</h3><p>例如 T-001 至 T-080，以保留角色及責任歸屬。</p></div>
+  </div>
+  <p style="color:var(--muted); font-size:14.5px; margin-top:16px;">提交時標示學生代號，系統自動歸檔；若訊息或檔案出現真實姓名、學校名稱、班別或電話號碼，系統於送入 AI 模型前自動遮蔽。</p>
+</section>
+
+<!-- ============ teachers ============ -->
+<div id="teachers" class="page-anchor" style="scroll-margin-top:80px;"></div>
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <h1>減輕文書負擔，支援差異化教學</h1>
+    <p class="tagline">透過 WhatsApp 提交觀察，Haidi 協助整合，最終專業決定由教師及 SENCO 作出。</p>
+  </div>
+</div>
+
+<section>
+  <div class="section-label">Daily Use</div>
+  <h2 class="section-title">日常使用</h2>
+  <p class="section-desc">教師在課堂或會後以語音、文字或相片提交觀察，無需開啟電腦或填表。Haidi 整合不同教師及治療師的觀察，檢查資料完整性，並檢索官方指引及冼權鋒教授八大範疇實務教材。</p>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Output</div>
+  <h2 class="section-title">可直接使用的輸出</h2>
+  <ul class="check-list">
+    <li>個案摘要</li>
+    <li>IEP 目標及短期目標草稿</li>
+    <li>課堂調適與行為策略建議</li>
+    <li>跨專業進度摘要</li>
+    <li>社交故事、視覺時間表及分層教材初稿</li>
+  </ul>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Final Say</div>
+  <h2 class="section-title">教師保留最終決定權</h2>
+  <p class="section-desc">Haidi 提供草稿與參考，並非最終定案。教師及 SENCO 審閱、修改及批准。</p>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Message Example</div>
+  <h2 class="section-title">訊息示例</h2>
+  <div class="example-box">
+    <p class="q">「S-001 今日由音樂科轉往數學科時拒絕轉換，並掩耳；出示視覺時間表後三分鐘內平靜。言語治療師指出其使用三字短句，職業治療師指出其需要深壓輸入。請協助整理個案並建議下一步。」</p>
+  </div>
+</section>
+
+<div class="cta-band">
+  <h2>想親身體驗？</h2>
+  <p>申請 7 日試用，減輕文書負擔。</p>
+  <a class="btn" href="https://wa.me/85298732733?text=你好Haidi，想申請7天試用，我的學校名稱是：" target="_blank" rel="noopener">WhatsApp 申請 7 日試用</a>
+</div>
+
+<!-- ============ principals ============ -->
+<div id="principals" class="page-anchor" style="scroll-margin-top:80px;"></div>
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <h1>掌握全校 SEN 支援完整圖像</h1>
+    <p class="tagline">個案會議前已備妥報告，教職員時間重新投放於學生支援，私隱及專業界線內建於系統架構。</p>
+  </div>
+</div>
+
+<section>
+  <div class="section-label">Governance</div>
+  <h2 class="section-title">管治價值</h2>
+  <ul class="check-list">
+    <li>個案會議前已備妥同一份完整報告，減少重複整理</li>
+    <li>全校紀錄格式一致，便於檢視與問責</li>
+    <li>每個個案均有提交、審閱及更新時間紀錄，利於校本追溯</li>
+  </ul>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Privacy</div>
+  <h2 class="section-title">私隱與專業界線</h2>
+  <p class="section-desc">學生以代號處理、個人資料遮蔽、符合 PDPO。Haidi 不作診斷、不處方、不作風險評估；遇高風險或超出範圍情況會提示轉介。詳見<a href="privacy.html" style="color:var(--green); font-weight:600;">私隱頁</a>。</p>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Activation</div>
+  <h2 class="section-title">學校開通程序（遠程辦理）</h2>
+  <div class="step-grid">
+    <div class="step"><div class="num">第一步</div><h3>確認名單</h3><p>學校確認參與試行的教師、SENCO 及家長名單。</p></div>
+    <div class="step"><div class="num">第二步</div><h3>提供號碼及角色</h3><p>提供參與者 WhatsApp 電話號碼及角色。</p></div>
+    <div class="step"><div class="num">第三步</div><h3>分配學生代號</h3><p>學校為學生分配校內代號，例如 S-001、S-002。</p></div>
+    <div class="step"><div class="num">第四步</div><h3>白名單及開通</h3><p>Haidi 完成號碼白名單及系統開通。</p></div>
+    <div class="step"><div class="num">第五步</div><h3>教師開始試行</h3><p>新加入者首次聯絡時核實身分後開通；試行期間收集回饋並調整報告模板。</p></div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Pilot</div>
+  <h2 class="section-title">先導小組試行</h2>
+  <p class="section-desc">建議由副校長、資訊科技主任、SENCO 及二至三位教師組成先導小組。先以少量去識別化個案測試，再比對 Haidi 綜合結果與校本專業判斷，確認技術及流程後才推展至全體教師。</p>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Verification</div>
+  <h2 class="section-title">四項技術驗證重點</h2>
+  <div class="cards">
+    <div class="card"><div class="kicker">一、文件辨識能力</div><h3>支援多種檔案格式</h3><p>支援 Word、PDF 及相片；模糊或辨識信心不足內容會標示待確認，不會自行猜測。</p></div>
+    <div class="card"><div class="kicker">二、去識別化流程與準確度</div><h3>遮蔽後先核對</h3><p>遮蔽姓名、學校名稱、班別、家長姓名及電話號碼等直接識別資料；學校資訊科技人員核對遮蔽版本後才進入分析。</p></div>
+    <div class="card"><div class="kicker">三、跨報告綜合分析的一致性</div><h3>與校本判斷比對</h3><p>將綜合摘要、需要分析及建議策略與校本專業判斷比對。</p></div>
+    <div class="card"><div class="kicker">四、文件時間與分析的關聯</div><h3>區分發生與上載日期</h3><p>區分事件發生日期與上載日期，按時間順序整理，避免新舊資料混淆。</p></div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Due Diligence</div>
+  <h2 class="section-title">盡職審查文件</h2>
+  <ul class="check-list">
+    <li>《學生資料保密機制說明》（教師適用）</li>
+    <li>《學校開通 Haidi 服務程序及教師使用指南》</li>
+    <li>《學生資料保密機制及家長使用說明》</li>
+    <li>《學生資料去識別化示範》</li>
+    <li>《Haidi 校本先導測試方案》</li>
+  </ul>
+  <p style="margin-top:16px;">可於<a href="resources.html" style="color:var(--green); font-weight:600;">資源中心</a>下載或向開通團隊索取。</p>
+</section>
+
+<div class="cta-band">
+  <h2>安排先導小組試行</h2>
+  <p>申請 7 日試用，以少量個案驗證成效。</p>
+  <a class="btn" href="https://wa.me/85298732733?text=你好Haidi，想申請7天試用，我的學校名稱是：" target="_blank" rel="noopener">WhatsApp 申請 7 日試用</a>
+</div>
+
+<!-- ============ knowledge-base ============ -->
+<div id="knowledge-base" class="page-anchor" style="scroll-margin-top:80px;"></div>
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <h1>建議依據來源</h1>
+    <p class="tagline">Haidi 生成的建議，建基於專業參考、官方指引與實務教材，作為檢索及建議的基礎。</p>
+  </div>
+</div>
+
+<section>
+  <div class="section-label">Advisor</div>
+  <h2 class="section-title">專業參考</h2>
+  <p class="section-desc">冼權鋒教授，香港教育大學特殊教育與輔導學系，提供特殊教育實務參考。</p>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Official</div>
+  <h2 class="section-title">官方指引</h2>
+  <p class="section-desc">教育局、衞生署、社會福利署，作為程序、轉介及家校協作參考。</p>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Categories</div>
+  <h2 class="section-title">香港九類 SEN（按官方分類）</h2>
+  <ul class="check-list">
+    <li>特殊學習困難（SpLD）</li>
+    <li>智力發展障礙（IDD）</li>
+    <li>自閉症譜系障礙（ASD）</li>
+    <li>注意力不足／過度活躍症（ADHD）</li>
+    <li>精神病（Mental Illness）</li>
+    <li>肢體傷殘（PD）</li>
+    <li>視覺障礙（VI）</li>
+    <li>聽力障礙（HI）</li>
+    <li>言語障礙（SLI）</li>
+  </ul>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Framework</div>
+  <h2 class="section-title">八大實務教學範疇</h2>
+  <p class="section-desc" style="max-width:none;">由冼權鋒教授提供專業參考：</p>
+  <ul class="check-list">
+    <li>一、特殊學習困難兒童的認識與教導</li>
+    <li>二、注意力不足及過度活躍症兒童的認識及教導</li>
+    <li>三、臨界智能及肢體障礙學生的認識與教導</li>
+    <li>四、課程調適及個別化教育計劃</li>
+    <li>五、教學策略及行為處理</li>
+    <li>六、自閉症譜系障礙的認識及教導</li>
+    <li>七、雙重特殊兒童的認識及教導</li>
+    <li>八、與家長及相關專業人士的協作</li>
+  </ul>
+  <div class="example-box" style="margin-top:22px;">
+    <p>九類為官方 SEN 分類；八大範疇為 Haidi 後端檢索的實務教材架構，兩者不宜混為一談。知識庫並非獨立查詢產品；Haidi 按個別學生整合情況檢索相關章節，再生成報告。</p>
+  </div>
+</section>
+
+
+<div class="video-row" style="margin-top:26px;">
+  <figure>
+    <video controls preload="none" poster="" playsinline>
+      <source src="assets/sin-8domains.mp4" type="video/mp4">
+    </video>
+    <figcaption>影片：冼教授教學範疇總介紹</figcaption>
+  </figure>
+</div>
+
+<div class="video-row" style="margin-top:26px;">
+  <figure>
+    <video controls preload="none" poster="" playsinline>
+      <source src="assets/dyslexia.mp4" type="video/mp4">
+    </video>
+    <figcaption>影片：讀寫障礙認識（SEN 個案認識示範）</figcaption>
+  </figure>
+</div>
+<div class="cta-band">
+  <h2>了解 Haidi 如何運用知識庫</h2>
+  <p>以一個去識別化個案即場展示檢索與整合。</p>
+  <a class="btn" href="https://wa.me/85298732733?text=你好Haidi，想申請7天試用，我的學校名稱是：" target="_blank" rel="noopener">WhatsApp 申請 7 日試用</a>
+</div>
+
+<!-- ============ privacy ============ -->
+<div id="privacy" class="page-anchor" style="scroll-margin-top:80px;"></div>
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <h1>私隱優先，專業有界</h1>
+    <p class="tagline">學生以代號處理，個人識別資料自動遮蔽；Haidi 不作診斷或臨床建議。</p>
+  </div>
+</div>
+
+<section>
+  <div class="section-label">De-identification</div>
+  <h2 class="section-title">代號化與遮蔽</h2>
+  <p class="section-desc">學生以代號（S-code）處理，教師以代號（T-code）識別。所有直接識別資料——真實姓名、學校名稱、班別、家長姓名、電話號碼——在送入 AI 模型前自動遮蔽或移除；學校可先核對遮蔽版本才進入分析。</p>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">PDPO</div>
+  <h2 class="section-title">符合 PDPO 要求</h2>
+  <p class="section-desc">符合香港《個人資料（私隱）條例》（PDPO）要求，實行資料最小化，不作商業出售或用於模型訓練。</p>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Boundaries</div>
+  <h2 class="section-title">專業界線</h2>
+  <p class="section-desc">Haidi 不作診斷、不處方、不作風險評估。遇醫療、診斷、自傷或傷人風險、多重障礙疊加或超出範圍情況，提示轉介教育心理學家或相關專業人士。</p>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Principle</div>
+  <h2 class="section-title">處理原則</h2>
+  <p class="section-desc">Haidi 的長期資料庫只儲存代號化紀錄。若訊息或檔案中出現真實姓名、學校名稱、班別或電話號碼，系統會於送入 AI 模型前自動遮蔽；未遮蔽的暫存內容在完成去識別化後即時清除。學校原有文件及 WhatsApp 平台本身之紀錄，仍由學校及平台按各自政策保存。</p>
+</section>
+
+<div class="cta-band">
+  <h2>索取完整私隱文件</h2>
+  <p>前往資源中心下載，或直接聯絡開通團隊。</p>
+  <a class="btn" href="resources.html">前往資源中心</a>
+</div>
+
+<!-- ============ resources ============ -->
+<div id="resources" class="page-anchor" style="scroll-margin-top:80px;"></div>
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <h1>學校資源</h1>
+    <p class="tagline">供學校及家長查閱的私隱說明、開通指南及示範文件。</p>
+  </div>
+</div>
+
+<section>
+  <div class="section-label">Downloads</div>
+  <h2 class="section-title">可下載文件</h2>
+  <div class="cards">
+    <div class="card"><h3>《Haidi 校本先導測試方案》</h3><p style="color:var(--muted); font-size:14.5px;">先導小組試行流程與四項技術驗證清單。</p><p style="margin-top:12px;"><a href="assets/haidi-pilot-plan.pdf" style="color:var(--green); font-weight:600;">下載 PDF →</a></p></div>
+    <div class="card"><h3>《學生資料去識別化示範》</h3><p style="color:var(--muted); font-size:14.5px;">以虛構資料展示遮蔽前後對照，只含虛構資料。</p><p style="margin-top:12px;"><a href="assets/haidi-deid-demo.pdf" style="color:var(--green); font-weight:600;">下載 PDF →</a></p></div>
+    <div class="card"><h3>《學生資料保密機制說明》</h3><p style="color:var(--muted); font-size:14.5px;">（教師適用）向開通團隊索取。</p></div>
+    <div class="card"><h3>《學校開通程序及使用指南》</h3><p style="color:var(--muted); font-size:14.5px;">向開通團隊索取。</p></div>
+    <div class="card"><h3>《家長使用說明》</h3><p style="color:var(--muted); font-size:14.5px;">向開通團隊索取。</p></div>
+  </div>
+  <p style="margin-top:22px; color:var(--muted); font-size:14.5px;">索取完整私隱文件或安排示範，請以 WhatsApp 聯絡 Haidi 開通團隊。</p>
+  <p style="margin-top:16px;"><a class="btn btn-primary" href="https://wa.me/85298732733?text=你好Haidi，想索取私隱文件" target="_blank" rel="noopener">WhatsApp 索取文件</a></p>
+</section>
+
+<section>
+  <div class="section-label">Free Animation</div>
+  <h2 class="section-title">免費 SEN 學生自我教育動畫短片</h2>
+  <p class="section-desc">提交簡單情境，24 小時內（工作天）獲取第一版動畫初稿。</p>
+  <p class="section-desc">透過短故事，幫學生睇清楚行為發生前嘅身體訊號、當時嘅選擇，以及更安全嘅處理方法。</p>
+  <p class="section-desc">適合家長、教師、SENCO、治療師使用。所有角色均為虛構，無需提供學生真實姓名、學校全名。</p>
+
+  <h3 style="font-size:19px; margin-top:28px;">示範短片</h3>
+  <div class="video-row" style="margin-top:18px;">
+    <figure>
+      <video controls preload="metadata" playsinline>
+        <source src="assets/selfmgmt.mp4" type="video/mp4">
+      </video>
+      <figcaption>P1–P3 · 自我管理（執書包三步）</figcaption>
+    </figure>
+  </div>
+  <div class="video-row" style="margin-top:18px;">
+    <figure>
+      <video controls preload="metadata" playsinline>
+        <source src="assets/social-skills.mp4" type="video/mp4">
+      </video>
+      <figcaption>S1–S3 · 社交技巧（打招呼三步）</figcaption>
+    </figure>
+  </div>
+  <div class="video-row" style="margin-top:18px;">
+    <figure>
+      <video controls preload="metadata" playsinline>
+        <source src="assets/junior-bullying.mp4" type="video/mp4">
+      </video>
+      <figcaption>S1–S3 · 俾人笑嗰陣，唔好即刻出手（真人示範）</figcaption>
+    </figure>
+  </div>
+  <div class="video-row" style="margin-top:18px;">
+    <figure>
+      <video controls preload="metadata" playsinline>
+        <source src="assets/senior-stress.mp4" type="video/mp4">
+      </video>
+      <figcaption>S4–S6 · 頂唔順唔係軟弱，開口求助先係本事（真人示範）</figcaption>
+    </figure>
+  </div>
+
+
+  <h3 style="font-size:19px; margin-top:28px;">提交情境，只需提供以下資料</h3>
+  <ul class="check-list">
+    <li>角色性別／外觀：男／女／不指定</li>
+    <li>年級：例如 P1–P3、P4–P6、S1–S3、S4–S6</li>
+    <li>想處理嘅行為：例如講大話、發脾氣、被嘲笑時反擊、拒絕轉堂</li>
+  </ul>
+
+  <p style="margin-top:22px;"><a class="btn btn-primary" href="https://wa.me/85298732733?text=你好Haidi，想提交動畫短片情境" target="_blank" rel="noopener">WhatsApp 提交情境</a></p>
+</section>
+
+<!-- ============ about ============ -->
+<div id="about" class="page-anchor" style="scroll-margin-top:80px;"></div>
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <h1>二十七年，一直以科技服務香港</h1>
+    <p class="tagline">由多媒體電話網絡到 AI 助手，ITM 以科技連繫香港人的日常生活。</p>
+  </div>
+</div>
+
+<section>
+  <div class="section-label">About ITM</div>
+  <h2 class="section-title">關於 ITM</h2>
+  <p class="section-desc">ITM 源自 INFA TeleMedia，自 1999 年起紮根香港。由當年參與赤鱲角香港國際機場及香港地鐵的多媒體電話網絡、7-Eleven 便利資訊亭，到為滙豐銀行、藍十字提供支付系統，以至中旅社及香港迪士尼的購票系統，我們一路以科技連繫香港人的日常生活。</p>
+  <p class="section-desc" style="margin-top:14px;">今日，我們將這二十七年累積的經驗，注入 Haidi——一個以人為本、人機協同的 AI 助手。</p>
+</section>
+
+<section style="padding-top:0;">
+  <div class="section-label">Human Augmented Intelligence</div>
+  <h2 class="section-title">科技加持專業，而非取代人手</h2>
+  <p class="section-desc">AI 是助手，專業判斷始終由人作出。</p>
+  <div class="cards" style="margin-top:22px;">
+    <div class="card"><div class="kicker">以人為本</div><h3>AI 是助手</h3><p>Haidi 提供草稿、整合與參考，最終決定由教師、SENCO 及專業人士作出。</p></div>
+    <div class="card"><div class="kicker">人機協同</div><h3>科技加持專業</h3><p>自動化處理繁瑣文書，讓專業人士把時間投放於學生。</p></div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <h2>了解 ITM 與 Haidi</h2>
+  <p>申請 7 日試用，親身體驗人機協同的個案整合。</p>
+  <a class="btn" href="https://wa.me/85298732733?text=你好Haidi，想申請7天試用，我的學校名稱是：" target="_blank" rel="noopener">WhatsApp 申請 7 日試用</a>
+</div>
 <footer>
   <div class="page-footer-links">
-    <a href="index.html">首頁</a>
-    <a href="how-it-works.html">運作流程</a>
-    <a href="teachers.html">教師及 SENCO</a>
-    <a href="principals.html">校長專區</a>
-    <a href="knowledge-base.html">知識庫</a>
-    <a href="privacy.html">私隱與安全</a>
-    <a href="resources.html">資源中心</a>
-    <a href="about.html">關於 ITM</a>
+    <a href="#home">首頁</a>
+    <a href="#how-it-works">運作流程</a>
+    <a href="#teachers">教師及 SENCO</a>
+    <a href="#principals">校長專區</a>
+    <a href="#knowledge-base">知識庫</a>
+    <a href="#privacy">私隱與安全</a>
+    <a href="#resources">資源中心</a>
+    <a href="#about">關於 ITM</a>
   </div>
   <div>ITM Global Limited (Est. 1999)</div>
   <div style="margin-top:12px;"><a href="https://wa.me/85298732733" target="_blank" rel="noopener" style="display:inline-block; background:#25D366; color:#fff; padding:12px 26px; border-radius:10px; font-size:16px; font-weight:700; text-decoration:none;">WhatsApp 852 9873 2733</a></div>

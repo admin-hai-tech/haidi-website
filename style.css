@@ -190,22 +190,6 @@
     nav { display: none; }
   }
 
-  .wa-float {
-    position: fixed;
-    bottom: 210px;
-    right: 22px;
-    width: 62px;
-    height: 62px;
-    background: #25D366;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 4px 16px rgba(0,0,0,.28);
-    z-index: 999;
-    transition: transform .2s ease;
-  }
-  .wa-float:hover { transform: scale(1.08); }
 
   /* Multi-page nav */
   nav a.active { color: var(--green); font-weight: 700; }

@@ -230,7 +230,7 @@
   .cta-band h2 { font-size: 28px; font-weight: 800; }
   .cta-band p { margin: 12px 0 26px; color: #d7e7dd; }
   .cta-band .btn { color: var(--green-deep); background: #fff; }
-  .page-footer-links { display: flex; flex-wrap: wrap; gap: 6px 16px; justify-content: center; padding: 6px 0 12px; font-size: 13px; }
+  .page-footer-links { display: flex; flex-wrap: nowrap; gap: 6px 10px; justify-content: center; padding: 6px 0 12px; font-size: 12.5px; white-space: nowrap; }
   @media (max-width: 820px) {
     .step-grid { grid-template-columns: 1fr; }
   }
